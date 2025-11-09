@@ -1,0 +1,11 @@
+name: Validate Project Structure
+on: [push, pull_request]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Validate Structure
+        run: |
+          echo "伪人正在检查项目结构..."
+          [ -f README.md ] && echo "✓ README存在" || echo "✗ README缺失"

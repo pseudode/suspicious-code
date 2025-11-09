@@ -1,0 +1,11 @@
+{
+  "project_name": "项目名称",
+  "description": "项目描述",
+  "ai_assistant": "GPT-4/Copilot/Claude等",
+  "model_version": "具体版本",
+  "creation_date": "2024-01-01",
+  "primary_language": "Python/JavaScript/等",
+  "tags": ["标签1", "标签2"],
+  "complexity": "beginner/intermediate/advanced",
+  "status": "completed/testing/draft"
+}
